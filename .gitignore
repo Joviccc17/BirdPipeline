@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+audio_files/*.mp3
+audio_files/*.wav
+results/
+.snakemake/
