@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "common_name": "Black-bellied Whistling-Duck",
+      "scientific_name": "Dendrocygna autumnalis",
+      "start_time": 0.0,
+      "end_time": 3.0,
+      "confidence": 0.9876432418823242,
+      "label": "Dendrocygna autumnalis_Black-bellied Whistling-Duck"
+    }
+  ]
+}

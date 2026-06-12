@@ -1,0 +1,42 @@
+[
+  {
+    "key": 2473325,
+    "nameKey": 4876726,
+    "datasetKey": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "constituentKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+    "nubKey": 2473325,
+    "parentKey": 2473324,
+    "parent": "Guttera",
+    "basionymKey": 12292958,
+    "basionym": "Numida pucherani Hartlaub, 1861",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Galliformes",
+    "family": "Numididae",
+    "genus": "Guttera",
+    "species": "Guttera pucherani",
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 212,
+    "orderKey": 723,
+    "familyKey": 5260,
+    "genusKey": 2473324,
+    "speciesKey": 2473325,
+    "scientificName": "Guttera pucherani (Hartlaub, 1861)",
+    "canonicalName": "Guttera pucherani",
+    "authorship": "(Hartlaub, 1861) ",
+    "nameType": "SCIENTIFIC",
+    "taxonomicStatus": "ACCEPTED",
+    "rank": "SPECIES",
+    "origin": "SOURCE",
+    "numDescendants": 5,
+    "numOccurrences": 0,
+    "taxonID": "gbif:2473325",
+    "extinct": false,
+    "habitats": [],
+    "nomenclaturalStatus": [],
+    "threatStatuses": [
+      "LEAST_CONCERN"
+    ]
+  }
+]

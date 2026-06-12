@@ -1,0 +1,108 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-06-12 12:16:31
+  Workflow ID: 7f253524-6a0b-4a2f-bdae-e931c542d883
+  Platform: Windows-11-10.0.26200-SP0
+  Host: Dorian
+  User: doria
+  Snakemake version: 9.23.0
+  Python version: 3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]
+  Command: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline\venv\Scripts\snakemake --cores 1
+  Snakefile: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline\Snakefile
+  Base directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Run directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Working directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Config file(s): ['config.yaml']
+  Config MD5: 4e8b32d8c5a1c718e303cbc33b789ec4
+
+Building DAG of jobs...
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job                     count
+--------------------  -------
+collect_taxonomy            1
+consume_observations        1
+upload_audio                1
+classify_audio              1
+generate_report             1
+all                         1
+total                       6
+
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Jun 12 12:16:31 2026]
+localrule collect_taxonomy:
+    output: results/markers/taxonomy.done
+    jobid: 4
+    reason: Missing output files: results/markers/taxonomy.done
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+Touching output file results/markers/taxonomy.done.
+[Fri Jun 12 12:16:37 2026]
+Finished jobid: 4 (Rule: collect_taxonomy)
+1 of 6 steps (17%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Jun 12 12:16:37 2026]
+localrule upload_audio:
+    input: results/markers/taxonomy.done
+    output: results/markers/audio.done
+    jobid: 3
+    reason: Missing output files: results/markers/audio.done; Input files updated by another job: results/markers/taxonomy.done
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+Select jobs to execute...
+Touching output file results/markers/audio.done.
+[Fri Jun 12 12:16:39 2026]
+Finished jobid: 3 (Rule: upload_audio)
+2 of 6 steps (33%) done
+Execute 1 jobs...
+[Fri Jun 12 12:16:39 2026]
+localrule classify_audio:
+    input: results/markers/audio.done
+    output: results/markers/classify.done
+    jobid: 2
+    reason: Missing output files: results/markers/classify.done; Input files updated by another job: results/markers/audio.done
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+Select jobs to execute...
+Touching output file results/markers/classify.done.
+[Fri Jun 12 12:16:40 2026]
+Finished jobid: 2 (Rule: classify_audio)
+3 of 6 steps (50%) done
+Execute 1 jobs...
+[Fri Jun 12 12:16:40 2026]
+localrule consume_observations:
+    input: results/markers/taxonomy.done
+    output: results/markers/observations.done
+    jobid: 5
+    reason: Missing output files: results/markers/observations.done; Input files updated by another job: results/markers/taxonomy.done
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+Touching output file results/markers/observations.done.
+[Fri Jun 12 12:16:51 2026]
+Finished jobid: 5 (Rule: consume_observations)
+4 of 6 steps (67%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Jun 12 12:16:51 2026]
+localrule generate_report:
+    input: results/markers/classify.done, results/markers/observations.done
+    output: results/report.csv
+    jobid: 1
+    reason: Missing output files: results/report.csv; Input files updated by another job: results/markers/classify.done, results/markers/observations.done
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+[Fri Jun 12 12:16:52 2026]
+Finished jobid: 1 (Rule: generate_report)
+5 of 6 steps (83%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Jun 12 12:16:52 2026]
+localrule all:
+    input: results/report.csv
+    jobid: 0
+    reason: Input files updated by another job: results/report.csv
+    resources: tmpdir=C:\Users\doria\AppData\Local\Temp
+[Fri Jun 12 12:16:52 2026]
+Finished jobid: 0 (Rule: all)
+6 of 6 steps (100%) done
+Complete log(s): C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline\.snakemake\log\2026-06-12T121631.319219.snakemake.log

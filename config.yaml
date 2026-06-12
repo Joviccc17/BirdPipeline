@@ -1,0 +1,16 @@
+audio_dir: audio_files
+audio_location:
+  lon: 15.9819
+  lat: 45.8150
+
+taxonomy_base_url: https://aves.regoch.net
+classify_url: https://aves.regoch.net/api/classify
+
+kafka_topic: bird-observations
+kafka_group_id: birdpipeline-consumer
+
+min_confidence: 0.5
+fuzzy_threshold: 80
+
+minio_audio_bucket: bird-audio
+minio_logs_bucket: classify-logs

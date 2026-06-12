@@ -1,0 +1,21 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-06-12 12:10:40
+  Workflow ID: 4eea7720-6968-4521-b3d5-cd8895e381ef
+  Platform: Windows-11-10.0.26200-SP0
+  Host: Dorian
+  User: doria
+  Snakemake version: 9.23.0
+  Python version: 3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]
+  Command: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline\venv\Scripts\snakemake --cores 1
+  Snakefile: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline\Snakefile
+  Base directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Run directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Working directory: C:\3.Godina_ALGEBRA\PPPKFinalDrugiProjekt\BirdPipeline
+  Config file(s): ['config.yaml']
+  Config MD5: 4e8b32d8c5a1c718e303cbc33b789ec4
+
+Building DAG of jobs...
+Nothing to be done (all requested files are present and up to date).
