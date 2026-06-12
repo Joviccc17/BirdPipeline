@@ -45,6 +45,11 @@ rule generate_report:
     output:
         "results/report.csv"
     params:
+        python = sys.executable,
         species_query = config.get("species_query", "")
-    shell:
-        "{sys.executable} -m birdpipeline.report"
+    run:
+        import subprocess
+        cmd = [params.python, "-m", "birdpipeline.report"]
+        if params.species_query:
+            cmd += ["--species-query", params.species_query]
+        subprocess.run(cmd, check=True)

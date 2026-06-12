@@ -24,7 +24,8 @@ def get_collections():
 def ensure_indexes():
     cols = get_collections()
     cols["species"].create_index("canonicalName_norm", unique=True, sparse=True)
+    cols["species"].create_index("speciesKey", unique=True, sparse=True)  # ← dodaj ovo
     cols["audio_files"].create_index("object_key", unique=True)
     cols["observations"].create_index("species_code")
-    cols["classifications"].create_index("species_code")
+    cols["classifications"].create_index("species_key")
     print("Indexes ensured.")
